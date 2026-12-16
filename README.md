@@ -9,6 +9,8 @@ Hoy montamos juntos, desde cero, el entorno con el que trabajaremos todo el prog
 | Archivo | Qué es |
 |---|---|
 | `cuaderno/codigo_sesion01.ipynb` | Todo el código de las diapositivas, listo para ejecutar, y la práctica con celdas para resolverla |
+| `practica/finanzas.py` | Solución de la práctica: `tem_desde_tea`, `calcular_cuota` y el reto del cronograma |
+| `practica/pruebas.py` | Las pruebas con `assert` (ejecuta `python pruebas.py` dentro de `practica/`) |
 | `requirements_ejemplo.txt` | Ejemplo de requirements.txt escrito a mano, con versiones fijadas y comentarios |
 
 > Este repositorio es de consulta. Tu trabajo lo haces en **tu propia carpeta**, creada desde cero en clase.

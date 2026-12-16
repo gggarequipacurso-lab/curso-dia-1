@@ -9,6 +9,7 @@ Hoy montamos juntos, desde cero, el entorno con el que trabajaremos todo el prog
 | Archivo | Qué es |
 |---|---|
 | `cuaderno/codigo_sesion01.ipynb` | Todo el código de las diapositivas, listo para ejecutar, y la práctica con celdas para resolverla |
+| `requirements_ejemplo.txt` | Ejemplo de requirements.txt escrito a mano, con versiones fijadas y comentarios |
 
 > Este repositorio es de consulta. Tu trabajo lo haces en **tu propia carpeta**, creada desde cero en clase.
 
@@ -48,6 +49,7 @@ python -m pip freeze > requirements.txt
 Set-Content .env "CAJA_ENTORNO=laboratorio"
 Set-Content .gitignore ".env", ".venv/", "__pycache__/"
 ```
+`pip freeze` lista todo lo instalado, dependencias incluidas (casi 100 líneas). Compáralo con `requirements_ejemplo.txt`, que solo recoge lo que usas directamente, con comentarios: es la forma habitual de mantener la lista a mano.
 
 **5 · Tu primer cuaderno y tu primer commit**
 - En VS Code: `Ctrl+Mayús+P` > *Create: New Jupyter Notebook*, guárdalo como `sesion01.ipynb` y elige el kernel **.venv**.

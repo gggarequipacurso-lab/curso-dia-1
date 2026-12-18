@@ -70,6 +70,7 @@ git commit -m "Sesión 1: entorno y primer cuaderno"
 | La ejecución de scripts está deshabilitada | `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, o cmd |
 | pip falla con SSL, proxy o timeout | `pip --proxy http://proxy:puerto`; el certificado te lo da TI |
 | `ModuleNotFoundError` en el cuaderno | Kernel equivocado: Select Kernel > `.venv` |
+| VS Code pide instalar `ipykernel` en «Python 3.1x» (*Running cells with … requires the ipykernel package*) | No instales nada: está usando otro Python. Pulsa el nombre del kernel (arriba a la derecha) > *Select Another Kernel* > *Python Environments* > `.venv` |
 | `git` no se reconoce | Instala Git for Windows y abre una terminal nueva |
 | pip instala pero no aparece | Usa `python -m pip` con el `.venv` activado |
 

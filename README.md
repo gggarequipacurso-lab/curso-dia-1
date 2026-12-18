@@ -53,8 +53,15 @@ Set-Content .gitignore ".env", ".venv/", "__pycache__/"
 ```
 `pip freeze` lista todo lo instalado, dependencias incluidas (casi 100 líneas). Compáralo con `requirements_ejemplo.txt`, que solo recoge lo que usas directamente, con comentarios: es la forma habitual de mantener la lista a mano.
 
+**4b · Que VS Code use siempre tu `.venv`** (con el `.venv` activado)
+```
+python -m ipykernel install --user --name curso-agentes --display-name "Curso agentes (.venv)"
+jupyter kernelspec list      # debe salir curso-agentes
+```
+Después, en VS Code: `Ctrl+Mayús+P` > *Python: Select Interpreter* > elige el `.venv` (Python 3.12.x) de tu carpeta. Así la terminal y los cuadernos usan siempre el Python del curso, aunque tengas otros instalados.
+
 **5 · Tu primer cuaderno y tu primer commit**
-- En VS Code: `Ctrl+Mayús+P` > *Create: New Jupyter Notebook*, guárdalo como `sesion01.ipynb` y elige el kernel **.venv**.
+- En VS Code: `Ctrl+Mayús+P` > *Create: New Jupyter Notebook*, guárdalo como `sesion01.ipynb` y elige el kernel **Curso agentes (.venv)** (*Select Kernel* > *Jupyter Kernel*).
 - Después, en la terminal:
 ```
 git init
@@ -69,8 +76,8 @@ git commit -m "Sesión 1: entorno y primer cuaderno"
 | `python` abre la Microsoft Store | Quita el alias; instala 3.12 desde python.org o winget |
 | La ejecución de scripts está deshabilitada | `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, o cmd |
 | pip falla con SSL, proxy o timeout | `pip --proxy http://proxy:puerto`; el certificado te lo da TI |
-| `ModuleNotFoundError` en el cuaderno | Kernel equivocado: Select Kernel > `.venv` |
-| VS Code pide instalar `ipykernel` en «Python 3.1x» (*Running cells with … requires the ipykernel package*) | No instales nada: está usando otro Python. Pulsa el nombre del kernel (arriba a la derecha) > *Select Another Kernel* > *Python Environments* > `.venv` |
+| `ModuleNotFoundError` en el cuaderno | Kernel equivocado: *Select Kernel* > *Jupyter Kernel* > **Curso agentes (.venv)** |
+| VS Code pide instalar `ipykernel` en «Python 3.1x» (*Running cells with … requires the ipykernel package*) | No instales nada: está usando otro Python. Pulsa el nombre del kernel (arriba a la derecha) > *Select Another Kernel* > *Jupyter Kernel* > **Curso agentes (.venv)** (o *Python Environments* > `.venv`) |
 | `git` no se reconoce | Instala Git for Windows y abre una terminal nueva |
 | pip instala pero no aparece | Usa `python -m pip` con el `.venv` activado |
 
